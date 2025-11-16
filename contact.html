@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --secondary-color: #1e293b;
+            --background-color: #f1f5f9;
+            --text-color: #1e293b;
+            --light-text: #f8fafc;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background-color: var(--secondary-color);
+            color: var(--light-text);
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--light-text);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 20px;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+        }
+        
+        .nav-links a.active {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+        }
+
+        .main-content {
+            display: flex;
+            gap: 20px;
+            padding-top: 30px;
+        }
+        
+        .section-left {
+            flex: 2; 
+        }
+
+        .section-right {
+            flex: 1;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+        }
+
+        .card {
+            padding: 20px;
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .card p a {
+            color: var(--primary-color);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .card p a:hover {
+            color: var(--secondary-color);
+        }
+
+        .icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+            color: var(--primary-color);
+        }
+        
+        .icon-mail::before { content: "✉"; }
+        .icon-phone::before { content: "📞"; }
+        .icon-map::before { content: "📍"; }
+        .icon-instagram::before { content: "#"; }
+        .icon-facebook::before { content: "f"; }
+        .icon-twitter::before { content: "t"; }
+        .icon-linkedin::before { content: "in"; }
+
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-links {
+                margin-top: 15px;
+            }
+
+            .nav-links a {
+                margin: 5px 10px;
+                display: inline-block;
+            }
+            
+            .section-left, .section-right {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a href="index.html" class="logo">Febry Dian Nugraha</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="gallery.html">Project / Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <h1 style="font-size: 2.5rem; color: var(--secondary-color);">Hubungi Saya (Contact)</h1>
+            <p style="font-size: 1.1rem; color: #64748b;">Saya terbuka untuk kolaborasi, proyek, dan peluang kerja.</p>
+        </div>
+        
+        <main class="main-content">
+            
+            <section class="section-left">
+                <div class="card">
+                    <h3>Detail Kontak Pribadi</h3>
+                    <p>
+                        <span class="icon icon-mail"></span>
+                        <strong>Email Utama:</strong> febrydian9110@gmail.com
+                    </p>
+                    <p>
+                        <span class="icon icon-phone"></span>
+                        <strong>Telepon/WhatsApp:</strong> 081221823281
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <span class="icon icon-map"></span>
+                        <strong>Alamat Domisili:</strong> Bukit Kencana Residence Blok M12 No. 2
+                    </p>
+                </div>
+                
+            </section>
+            
+            <section class="section-right">
+                <div class="card">
+                    <h3>Media Sosial</h3>
+                    <p>
+                        <a href="https://www.linkedin.com/in/febrydiann" target="_blank">LinkedIn</a>
+                    </p>
+                    <p>
+                        <a href="https://www.instagram.com/eryyyydn" target="_blank">Instagram</a>
+                    </p>
+                    <p>
+                        <a href="https://www.facebook.com/febrydiann" target="_blank">Facebook</a>
+                    </p>
+                    <p style="margin-bottom: 0;">
+                        <a href="https://twitter.com/ryeriiidn" target="_blank">Twitter (X)</a>
+                    </p>
+                </div>
+            </section>
+            
+        </main>
+        
+        <footer>
+            <p style="text-align: center; margin-top: 30px; padding: 10px; font-size: 0.9rem; color: #64748b;">
+                &copy; Febry Dian Nugraha 2025.
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

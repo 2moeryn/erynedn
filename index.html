@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Febry Dian Nugraha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #4f46e5; 
+            --secondary-color: #1e293b; 
+            --background-color: #f1f5f9;
+            --text-color: #1e293b;
+            --light-text: #f8fafc;
+            --card-bg: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --border-radius: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background-color: var(--secondary-color);
+            color: var(--light-text);
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--light-text);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: var(--light-text);
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 20px;
+            padding: 8px 15px;
+            border-radius: 8px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+        }
+        
+        .nav-links a.active {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+        }
+
+        .main-content {
+            display: flex;
+            gap: 20px;
+            padding-top: 30px;
+        }
+
+        .section-left, .section-right {
+            padding: 20px;
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .section-left {
+            flex: 1.5; 
+        }
+
+        .section-right {
+            flex: 1;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 5px;
+        }
+
+        .profile-card {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-card img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .card {
+            padding: 20px;
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+        }
+
+        .card p {
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .card li {
+            background-color: #e0e7ff;
+            color: var(--primary-color);
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 5px;
+            margin: 5px 5px 5px 0;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding-top: 30px;
+        }
+
+        .project-item {
+            background-color: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .project-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .project-info {
+            padding: 20px;
+        }
+
+        .project-info h4 {
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+            font-size: 1.25rem;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-links {
+                margin-top: 15px;
+            }
+
+            .nav-links a {
+                margin: 5px 10px;
+                display: inline-block;
+            }
+            
+            .section-left, .section-right {
+                flex: 1; 
+            }
+            
+            .profile-card img {
+                width: 70%;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="navbar">
+            <a href="index.html" class="logo">Febry Dian Nugraha</a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="gallery.html">Project / Gallery</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="main-content">
+            <section class="section-left">
+                <div class="profile-card">
+                     <img src="img/Febry.JPG" alt="Febry Dian Nugraha Profile">
+                    <h2>Febry Dian Nugraha</h2>
+                    <p style="color: var(--primary-color); font-weight: 600; margin-top: 5px;">Mahasiswa</p>
+                </div>
+
+                <div class="card">
+                    <h3>Keterangan</h3>
+                    <p>
+                        <strong>Hi, saya Febry Dian Nugraha.</strong> Saya adalah mahasiswa aktif Teknik Informatika di Universitas Teknologi Bandung. Saya memiliki minat besar dalam pengembangan web dan pemrograman, khususnya dalam menciptakan solusi digital yang efisien dan <em>user-friendly</em>. Saya seorang pekerja keras, selalu bersemangat untuk mempelajari teknologi baru, dan siap berkontribusi dalam tim yang dinamis.
+                    </p>
+                </div>
+                
+                <div class="card">
+                    <h3>Detail Profil Singkat</h3>
+                    <p><strong>Nama:</strong> Febry Dian Nugraha</p>
+                    <p><strong>NIM:</strong> 23552011111</p>
+                    <p><strong>Program Studi:</strong> Teknik Informatika</p>
+                    <p><strong>Universitas:</strong> Universitas Teknologi Bandung</p>
+                </div>
+            </section>
+            
+            <section class="section-right">
+                <div class="card">
+                    <h3>Keterampilan Teknis</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Kotlin (Basic)</li>
+                        <li>PHP (Basic)</li>
+                        <li>MySQL/Firebase</li>
+                        <li>Version Control (Git)</li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <h3>Ringkasan Proyek</h3>
+                    <p>Saya telah berpartisipasi dalam beberapa proyek :</p>
+                    <ul>
+                        <li>Aplikasi Realtime Absensi Online Basis Firebase</li>
+                        <li>Website Portofolio Pribadi</li>
+                    </ul>
+                    <p style="margin-top: 15px; text-align: right;">
+                        <a href="gallery.html" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Lihat Semua Proyek &rarr;</a>
+                    </p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p style="text-align: center; margin-top: 30px; padding: 10px; font-size: 0.9rem; color: #64748b;">
+                &copy; Febry Dian Nugraha 2025.
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
